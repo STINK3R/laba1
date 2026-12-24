@@ -1,0 +1,17 @@
+# robots.txt учебного сайта «СкиллТропа»
+User-agent: *
+Disallow: /poisk/
+Disallow: /politika/
+Disallow: /*?q=
+Disallow: /*?ab=
+Allow: /assets/
+
+# Яндекс: метки рекламы не создают дублей
+User-agent: Yandex
+Disallow: /poisk/
+Disallow: /politika/
+Disallow: /*?q=
+Allow: /assets/
+Clean-param: ab&utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid
+
+Sitemap: https://skilltropa.example/sitemap.xml

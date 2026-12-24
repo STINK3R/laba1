@@ -1,0 +1,22 @@
+# Правила индексирования сайта турагентства
+User-agent: *
+Disallow: /poisk/
+Disallow: /politika/
+Disallow: /*?q=
+Disallow: /*?ab=
+Disallow: /*?direction=
+Allow: /assets/
+
+User-agent: Yandex
+Disallow: /poisk/
+Disallow: /politika/
+Disallow: /*?q=
+Disallow: /*?direction=
+Allow: /assets/
+Clean-param: ab&utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&fbclid
+
+# Картинки туров полезны для поиска по изображениям
+User-agent: Googlebot-Image
+Allow: /assets/img/
+
+Sitemap: https://vasilkovy-marshrut.example/sitemap.xml
